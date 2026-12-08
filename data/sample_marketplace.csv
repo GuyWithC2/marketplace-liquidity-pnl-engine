@@ -1,0 +1,145 @@
+vertical,vertical_label,market_segment,time_window,available_supply,demand_requests,fulfilled_orders,unfulfilled_orders,avg_order_value_eur,take_rate_pct,incentive_spend_eur
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Eixample,Weekday Lunch (13:00-15:00),177,176,171,5,18.31,0.24,1120.59
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Eixample,Fri Dinner (20:00-22:30),170,280,170,110,22.28,0.24,384.72
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Eixample,Sat Night Peak (22:00-02:00),115,114,105,9,20.11,0.24,212.18
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Eixample,Rainy Commute Surge,122,118,113,5,19.34,0.24,779.27
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Eixample,Tue Off-Peak (16:00-18:00),163,145,141,4,17.78,0.24,1079.06
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Eixample,Sun Evening Orders,112,108,104,4,21.49,0.24,287.2
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Ciutat Vella,Weekday Lunch (13:00-15:00),106,104,101,3,19.96,0.24,653.22
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Ciutat Vella,Fri Dinner (20:00-22:30),174,257,174,83,20.09,0.24,450.51
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Ciutat Vella,Sat Night Peak (22:00-02:00),113,132,113,19,21.91,0.24,308.74
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Ciutat Vella,Rainy Commute Surge,175,169,156,13,19.14,0.24,269.98
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Ciutat Vella,Tue Off-Peak (16:00-18:00),120,121,117,4,20.2,0.24,803.55
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Ciutat Vella,Sun Evening Orders,165,228,165,63,18.52,0.24,512.31
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Sant Martí (22@),Weekday Lunch (13:00-15:00),166,282,166,116,17.91,0.24,515.23
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Sant Martí (22@),Fri Dinner (20:00-22:30),107,109,106,3,17.86,0.24,741.35
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Sant Martí (22@),Sat Night Peak (22:00-02:00),125,124,121,3,19.85,0.24,1015.89
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Sant Martí (22@),Rainy Commute Surge,157,271,157,114,19.96,0.24,487.25
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Sant Martí (22@),Tue Off-Peak (16:00-18:00),133,127,116,11,20.65,0.24,198.96
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - Sant Martí (22@),Sun Evening Orders,140,144,138,6,21.23,0.24,992.79
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Centro,Weekday Lunch (13:00-15:00),104,155,104,51,21.49,0.24,341.25
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Centro,Fri Dinner (20:00-22:30),171,194,171,23,20.18,0.24,458.22
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Centro,Sat Night Peak (22:00-02:00),173,177,162,15,19.63,0.24,313.52
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Centro,Rainy Commute Surge,170,161,151,10,18.63,0.24,324.27
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Centro,Tue Off-Peak (16:00-18:00),126,229,126,103,20.98,0.24,355.45
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Centro,Sun Evening Orders,179,186,179,7,19.02,0.24,1326.94
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Salamanca,Weekday Lunch (13:00-15:00),101,167,101,66,18.91,0.24,232.06
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Salamanca,Fri Dinner (20:00-22:30),118,45,41,4,18.73,0.24,91.18
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Salamanca,Sat Night Peak (22:00-02:00),161,161,154,7,20.63,0.24,322.16
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Salamanca,Rainy Commute Surge,143,138,132,6,18.46,0.24,269.18
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Salamanca,Tue Off-Peak (16:00-18:00),147,248,147,101,18.65,0.24,413.59
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),MAD - Salamanca,Sun Evening Orders,112,124,112,12,18.22,0.24,305.66
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - L'Hospitalet,Weekday Lunch (13:00-15:00),107,110,107,3,20.77,0.24,728.67
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - L'Hospitalet,Fri Dinner (20:00-22:30),144,154,142,12,21.92,0.24,253.37
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - L'Hospitalet,Sat Night Peak (22:00-02:00),151,65,59,6,21.92,0.24,114.05
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - L'Hospitalet,Rainy Commute Surge,163,83,74,9,21.93,0.24,96.28
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - L'Hospitalet,Tue Off-Peak (16:00-18:00),98,95,90,5,18.33,0.24,151.71
+mobility_delivery,Ride-Hailing & Delivery (Glovo / Cabify / Bolt),BCN - L'Hospitalet,Sun Evening Orders,156,171,156,15,18.71,0.24,386.51
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Airport (BCN-T1) Corridor,Mon Morning Business Wave,63,61,60,1,75.03,0.22,1088.82
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Airport (BCN-T1) Corridor,Thu Evening Exec Departures,50,74,50,24,71.88,0.22,386.49
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Airport (BCN-T1) Corridor,Sun Flight Arrival Wave,59,32,29,3,73.67,0.22,118.9
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Airport (BCN-T1) Corridor,Congress / Mobile World Peak,62,92,62,30,67.99,0.22,426.45
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Airport (BCN-T1) Corridor,Midweek Off-Peak,69,39,35,4,81.51,0.22,92.41
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Airport (BCN-T1) Corridor,Early Red-Eye (05:00-07:00),70,72,70,2,71.73,0.22,1121.58
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Barajas (T4) Executive,Mon Morning Business Wave,48,47,44,3,77.33,0.22,278.7
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Barajas (T4) Executive,Thu Evening Exec Departures,41,44,41,3,74.13,0.22,174.83
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Barajas (T4) Executive,Sun Flight Arrival Wave,62,32,30,2,70.08,0.22,106.04
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Barajas (T4) Executive,Congress / Mobile World Peak,65,74,65,9,73.83,0.22,339.92
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Barajas (T4) Executive,Midweek Off-Peak,59,65,59,6,70.88,0.22,366.63
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Barajas (T4) Executive,Early Red-Eye (05:00-07:00),41,39,37,2,74.57,0.22,629.88
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Cruise Port Transfers,Mon Morning Business Wave,57,77,53,24,71.28,0.22,388.95
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Cruise Port Transfers,Thu Evening Exec Departures,55,95,55,40,66.34,0.22,375.07
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Cruise Port Transfers,Sun Flight Arrival Wave,56,90,56,34,82.37,0.22,396.92
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Cruise Port Transfers,Congress / Mobile World Peak,49,49,47,2,66.21,0.22,792.8
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Cruise Port Transfers,Midweek Off-Peak,70,123,70,53,67.92,0.22,438.43
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),BCN Cruise Port Transfers,Early Red-Eye (05:00-07:00),46,74,46,28,69.84,0.22,318.16
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Costa Brava Private Transfer,Mon Morning Business Wave,62,30,28,2,69.26,0.22,103.35
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Costa Brava Private Transfer,Thu Evening Exec Departures,63,53,51,2,65.53,0.22,743.02
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Costa Brava Private Transfer,Sun Flight Arrival Wave,61,64,59,5,73.32,0.22,305.51
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Costa Brava Private Transfer,Congress / Mobile World Peak,52,80,52,28,65.62,0.22,356.26
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Costa Brava Private Transfer,Midweek Off-Peak,59,56,55,1,67.73,0.22,998.43
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Costa Brava Private Transfer,Early Red-Eye (05:00-07:00),59,80,59,21,75.16,0.22,451.03
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Fira Barcelona Congress Route,Mon Morning Business Wave,59,55,53,2,71.75,0.22,1049.8
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Fira Barcelona Congress Route,Thu Evening Exec Departures,68,27,24,3,65.13,0.22,68.69
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Fira Barcelona Congress Route,Sun Flight Arrival Wave,61,84,61,23,65.22,0.22,451.2
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Fira Barcelona Congress Route,Congress / Mobile World Peak,47,45,43,2,80.59,0.22,238.02
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Fira Barcelona Congress Route,Midweek Off-Peak,65,65,60,5,79.32,0.22,351.1
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),Fira Barcelona Congress Route,Early Red-Eye (05:00-07:00),52,23,22,1,81.55,0.22,76.69
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Atocha Rail-Air Link,Mon Morning Business Wave,52,58,52,6,81.05,0.22,216.74
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Atocha Rail-Air Link,Thu Evening Exec Departures,65,59,58,1,65.0,0.22,961.46
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Atocha Rail-Air Link,Sun Flight Arrival Wave,41,17,16,1,75.12,0.22,81.15
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Atocha Rail-Air Link,Congress / Mobile World Peak,53,53,49,4,78.34,0.22,276.78
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Atocha Rail-Air Link,Midweek Off-Peak,64,62,58,4,74.69,0.22,234.88
+travel_chauffeur,Chauffeur & Travel Bookings (Blacklane / eDreams),MAD Atocha Rail-Air Link,Early Red-Eye (05:00-07:00),67,61,58,3,78.51,0.22,877.92
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Eixample - Entire Home,Fri-Sun Weekend Peak,243,235,224,11,163.61,0.15,1127.36
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Eixample - Entire Home,Summer High Season,239,231,224,7,146.91,0.15,1343.48
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Eixample - Entire Home,Congress / Event Dates,405,476,405,71,136.29,0.15,2431.63
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Eixample - Entire Home,Midweek Corporate Stay,331,346,331,15,151.43,0.15,1706.58
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Eixample - Entire Home,Shoulder Season Thu-Sun,313,431,301,130,157.22,0.15,2039.6
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Eixample - Entire Home,Winter Off-Peak Mon-Wed,336,393,336,57,165.34,0.15,1920.0
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Ciutat Vella - Boutique,Fri-Sun Weekend Peak,408,553,408,145,166.17,0.15,2667.55
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Ciutat Vella - Boutique,Summer High Season,414,400,377,23,152.55,0.15,2978.97
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Ciutat Vella - Boutique,Congress / Event Dates,357,376,356,20,166.54,0.15,2374.45
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Ciutat Vella - Boutique,Midweek Corporate Stay,277,505,277,228,156.14,0.15,2176.69
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Ciutat Vella - Boutique,Shoulder Season Thu-Sun,260,411,260,151,136.08,0.15,2149.6
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Ciutat Vella - Boutique,Winter Off-Peak Mon-Wed,413,216,199,17,163.31,0.15,833.91
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Gràcia - Local Stays,Fri-Sun Weekend Peak,255,295,255,40,160.05,0.15,1999.04
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Gràcia - Local Stays,Summer High Season,304,354,304,50,134.18,0.15,1503.19
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Gràcia - Local Stays,Congress / Event Dates,379,396,379,17,147.29,0.15,8291.66
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Gràcia - Local Stays,Midweek Corporate Stay,385,215,197,18,143.32,0.15,891.9
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Gràcia - Local Stays,Shoulder Season Thu-Sun,390,685,390,295,153.75,0.15,3739.8
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Gràcia - Local Stays,Winter Off-Peak Mon-Wed,405,463,405,58,137.98,0.15,2527.91
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sant Martí / Poblenou,Fri-Sun Weekend Peak,340,138,129,9,146.45,0.15,667.96
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sant Martí / Poblenou,Summer High Season,352,566,352,214,164.73,0.15,2838.71
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sant Martí / Poblenou,Congress / Event Dates,331,381,331,50,134.26,0.15,1730.75
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sant Martí / Poblenou,Midweek Corporate Stay,343,381,343,38,133.74,0.15,1796.08
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sant Martí / Poblenou,Shoulder Season Thu-Sun,337,312,302,10,146.09,0.15,7281.2
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sant Martí / Poblenou,Winter Off-Peak Mon-Wed,374,347,338,9,168.33,0.15,8047.45
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sants-Montjuïc,Fri-Sun Weekend Peak,401,640,401,239,169.46,0.15,3155.56
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sants-Montjuïc,Summer High Season,287,280,269,11,137.97,0.15,4881.33
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sants-Montjuïc,Congress / Event Dates,253,359,253,106,145.99,0.15,1766.45
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sants-Montjuïc,Midweek Corporate Stay,315,162,145,17,134.71,0.15,553.22
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sants-Montjuïc,Shoulder Season Thu-Sun,277,398,276,122,150.25,0.15,1872.95
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Sants-Montjuïc,Winter Off-Peak Mon-Wed,293,469,293,176,162.78,0.15,1912.06
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Barceloneta Beachfront,Fri-Sun Weekend Peak,239,275,239,36,143.44,0.15,1193.91
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Barceloneta Beachfront,Summer High Season,367,364,336,28,151.13,0.15,2011.13
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Barceloneta Beachfront,Congress / Event Dates,294,310,294,16,142.54,0.15,1445.71
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Barceloneta Beachfront,Midweek Corporate Stay,395,421,395,26,149.75,0.15,2031.47
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Barceloneta Beachfront,Shoulder Season Thu-Sun,270,273,255,18,145.12,0.15,1240.38
+hospitality_stays,Short-Term Stays & Hospitality (Airbnb Barcelona),Barceloneta Beachfront,Winter Off-Peak Mon-Wed,286,403,286,117,158.33,0.15,2373.66
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Business English (B2/C1),Weekday 18:00-21:00 CET,109,105,99,6,26.07,0.25,264.44
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Business English (B2/C1),US East Coast Evening Overlap,85,77,74,3,25.02,0.25,658.62
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Business English (B2/C1),Sunday Booking Surge,142,137,131,6,22.52,0.25,960.64
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Business English (B2/C1),Lunch Break 13:00-14:00,87,125,87,38,26.98,0.25,242.03
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Business English (B2/C1),Saturday Morning Slots,111,172,111,61,23.99,0.25,300.08
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Business English (B2/C1),Friday Late Afternoon,134,74,67,7,25.61,0.25,100.42
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Spanish for Expats (A1-B1),Weekday 18:00-21:00 CET,113,55,50,5,22.72,0.25,113.25
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Spanish for Expats (A1-B1),US East Coast Evening Overlap,105,99,95,4,25.26,0.25,700.22
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Spanish for Expats (A1-B1),Sunday Booking Surge,115,164,115,49,21.91,0.25,372.8
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Spanish for Expats (A1-B1),Lunch Break 13:00-14:00,85,73,72,1,26.46,0.25,573.72
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Spanish for Expats (A1-B1),Saturday Morning Slots,121,209,121,88,24.07,0.25,382.8
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Spanish for Expats (A1-B1),Friday Late Afternoon,138,140,138,2,25.99,0.25,1020.92
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Python & SQL Interview Prep,Weekday 18:00-21:00 CET,88,32,30,2,26.65,0.25,60.46
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Python & SQL Interview Prep,US East Coast Evening Overlap,129,187,129,58,26.49,0.25,357.36
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Python & SQL Interview Prep,Sunday Booking Surge,111,114,110,4,26.5,0.25,266.46
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Python & SQL Interview Prep,Lunch Break 13:00-14:00,101,95,91,4,24.62,0.25,836.57
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Python & SQL Interview Prep,Saturday Morning Slots,136,209,136,73,25.35,0.25,505.96
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Python & SQL Interview Prep,Friday Late Afternoon,139,231,139,92,26.36,0.25,380.62
+tutoring_services,1-on-1 Tutoring & Skills (Preply),German Relocation Prep,Weekday 18:00-21:00 CET,112,129,112,17,23.47,0.25,236.78
+tutoring_services,1-on-1 Tutoring & Skills (Preply),German Relocation Prep,US East Coast Evening Overlap,126,172,126,46,26.86,0.25,445.53
+tutoring_services,1-on-1 Tutoring & Skills (Preply),German Relocation Prep,Sunday Booking Surge,131,114,112,2,23.98,0.25,829.6
+tutoring_services,1-on-1 Tutoring & Skills (Preply),German Relocation Prep,Lunch Break 13:00-14:00,86,86,82,4,25.45,0.25,233.02
+tutoring_services,1-on-1 Tutoring & Skills (Preply),German Relocation Prep,Saturday Morning Slots,112,112,104,8,27.05,0.25,223.85
+tutoring_services,1-on-1 Tutoring & Skills (Preply),German Relocation Prep,Friday Late Afternoon,103,108,103,5,25.12,0.25,217.98
+tutoring_services,1-on-1 Tutoring & Skills (Preply),IELTS / TOEFL Exam Prep,Weekday 18:00-21:00 CET,117,99,98,1,24.99,0.25,953.0
+tutoring_services,1-on-1 Tutoring & Skills (Preply),IELTS / TOEFL Exam Prep,US East Coast Evening Overlap,137,152,137,15,25.24,0.25,364.1
+tutoring_services,1-on-1 Tutoring & Skills (Preply),IELTS / TOEFL Exam Prep,Sunday Booking Surge,125,129,125,4,22.28,0.25,1042.3
+tutoring_services,1-on-1 Tutoring & Skills (Preply),IELTS / TOEFL Exam Prep,Lunch Break 13:00-14:00,132,50,48,2,24.71,0.25,114.89
+tutoring_services,1-on-1 Tutoring & Skills (Preply),IELTS / TOEFL Exam Prep,Saturday Morning Slots,103,99,92,7,21.63,0.25,271.18
+tutoring_services,1-on-1 Tutoring & Skills (Preply),IELTS / TOEFL Exam Prep,Friday Late Afternoon,103,98,97,1,23.68,0.25,779.64
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Kids Math & Coding,Weekday 18:00-21:00 CET,106,106,99,7,22.66,0.25,207.93
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Kids Math & Coding,US East Coast Evening Overlap,104,107,103,4,25.39,0.25,897.35
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Kids Math & Coding,Sunday Booking Surge,120,172,120,52,24.09,0.25,330.03
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Kids Math & Coding,Lunch Break 13:00-14:00,142,227,142,85,26.1,0.25,375.71
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Kids Math & Coding,Saturday Morning Slots,136,197,136,61,24.43,0.25,354.52
+tutoring_services,1-on-1 Tutoring & Skills (Preply),Kids Math & Coding,Friday Late Afternoon,81,91,81,10,24.24,0.25,209.89
